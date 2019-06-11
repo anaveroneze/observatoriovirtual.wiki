@@ -8,7 +8,13 @@ Atualmente, pode-se realizar a execução remota do portal sem a necessidade de 
 ## Realizando experimentos
 
 Para realizar experimentos o usuário deve se registrar no sistema. 
-Os algoritmos disponíveis no portal são: 
+Os algoritmos disponíveis no portal podem ser acessados [aqui](https://github.com/anaveroneze/observatoriovirtual/wiki/Algoritmos-dispon%C3%ADveis).
+
+Na aba lateral "Experimentos" pode-se acessar os algoritmos disponíveis, com informações e referências sobre eles e acesso à página de execução.
+
+O usuário deve entrar com as informações necessárias no formulário de execução e clicar em "Executar". Com isso, ele será redirecionado à página contendo a tabela de experimentos realizados, podendo realizar *download* dos arquivos de entrada e de saída.
+
+ 
 
 
 
