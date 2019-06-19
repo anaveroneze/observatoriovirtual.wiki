@@ -1,4 +1,4 @@
-Maiores informações sobre cada algoritmo, includindo referências e código-fonte estão disponíveis no portal na aba de "Experimentos".
+Maiores informações sobre cada algoritmo, incluindo referências e código-fonte estão disponíveis no portal na aba de "Experimentos".
 
 ## Agrupamento
 
